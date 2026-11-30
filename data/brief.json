@@ -1,5 +1,5 @@
 {
-  "date": "29 November 2026",
+  "date": "30 November 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -25,38 +25,38 @@
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,297",
-      "detail": "+1.34%"
+      "value": "7,339",
+      "detail": "+2.17%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,130",
-      "detail": "+1.67%"
+      "value": "24,391",
+      "detail": "+3.41%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0939",
-      "detail": "-0.28%"
+      "value": "1.0877",
+      "detail": "-0.87%"
     },
     {
       "name": "Oro",
-      "value": "$3,668.50",
-      "detail": "+3.75%"
+      "value": "$3,664.30",
+      "detail": "-0.11%"
     },
     {
       "name": "Brent",
-      "value": "$90.84",
-      "detail": "-3.98%"
+      "value": "$89.17",
+      "detail": "+1.27%"
     },
     {
       "name": "Bitcoin",
-      "value": "$59,580",
-      "detail": "+0.44%"
+      "value": "$59,067",
+      "detail": "-1.49%"
     },
     {
       "name": "VIX",
-      "value": "23.81",
-      "detail": "-11.16%"
+      "value": "23.03",
+      "detail": "-3.28%"
     }
   ],
   "ai": {
