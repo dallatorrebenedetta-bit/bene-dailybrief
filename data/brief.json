@@ -1,5 +1,5 @@
 {
-  "date": "30 November 2026",
+  "date": "01 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -14,66 +14,66 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNNTVBoOFdMV2RVSFg5R1FjdzExdjJoajdyVW9yb0k5SlRkVHNLdmRza2pDcUFzNkx6cUJ2TlZuV0hPN0E4andJUmxqczYtcS04bzVGRV9WZmRSTGYxNTZvNzYtdV9EU0J5OW9wVGNyTzN5QldmTHRSVGtZVVBZQ2lUUGZzUkNKYmJ6RXVRdnFyY2k3M01WajlfZXNZNWhxTGEwZnF5MU80ZGJQaU1r?oc=5"
     },
     {
-      "title": "Un'effrazione su quattro avviene tra il cambio dell'ora e la fine dell'anno – Company Announcement",
+      "title": "eGain for Amazon Connect Customer offre conoscenze affidabili basate sull’IA a entrambi gli interlocutori della chiamata – Company Announcement - FT.com",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjdYaVdCWTgwTWptQW40aVRiTHhkUUtPM2xFMlYxOThOdWpDXy1weE1ocDIyNk5jbkZVeEs5OVc5YzdhUmkybDFBNlV1NlYzTEQ0Q3Q0bnNrMzY2d0VGUVU2cy1FUUFTU0JCeXR0bC1rZEJLcVRxb3pRcDNDUllRQk1KTmNDcHFZT25oQnJkR0pxc3NLLU5iQ1hUSUxJQWl3QXhSUm43YmJzUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkzUFQwYXFmM2NpU1ZHV2xYRFRKOUJjZVc4enBETDYtTmRrX1JlR25WaDBpYm9ELUt6bERwZEU1V01RZDNEYXQ1M3NXU2I5M3RlVUhIQjNGS2JkZi1jZnY5OVpPRl84aEg4SzZwRDVKalVmUS1HY3l6U0duQU5Xa0pZVXRQaThXTHZua0Z0aTM4NVN4TnUw?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,339",
-      "detail": "+2.17%"
+      "value": "7,404",
+      "detail": "+1.46%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,391",
-      "detail": "+3.41%"
+      "value": "24,800",
+      "detail": "+2.78%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0877",
-      "detail": "-0.87%"
+      "value": "1.0865",
+      "detail": "-0.62%"
     },
     {
       "name": "Oro",
-      "value": "$3,664.30",
-      "detail": "-0.11%"
+      "value": "$3,629.70",
+      "detail": "-0.98%"
     },
     {
       "name": "Brent",
-      "value": "$89.17",
-      "detail": "+1.27%"
+      "value": "$92.00",
+      "detail": "-3.83%"
     },
     {
       "name": "Bitcoin",
-      "value": "$59,067",
-      "detail": "-1.49%"
+      "value": "$59,596",
+      "detail": "+0.10%"
     },
     {
       "name": "VIX",
-      "value": "23.03",
-      "detail": "-3.28%"
+      "value": "19.26",
+      "detail": "-12.30%"
     }
   ],
   "ai": {
-    "title": "Un'effrazione su quattro avviene tra il cambio dell'ora e la fine dell'anno – Company Announcement",
+    "title": "eGain for Amazon Connect Customer offre conoscenze affidabili basate sull’IA a entrambi gli interlocutori della chiamata – Company Announcement - FT.com",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjdYaVdCWTgwTWptQW40aVRiTHhkUUtPM2xFMlYxOThOdWpDXy1weE1ocDIyNk5jbkZVeEs5OVc5YzdhUmkybDFBNlV1NlYzTEQ0Q3Q0bnNrMzY2d0VGUVU2cy1FUUFTU0JCeXR0bC1rZEJLcVRxb3pRcDNDUllRQk1KTmNDcHFZT25oQnJkR0pxc3NLLU5iQ1hUSUxJQWl3QXhSUm43YmJzUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkzUFQwYXFmM2NpU1ZHV2xYRFRKOUJjZVc4enBETDYtTmRrX1JlR25WaDBpYm9ELUt6bERwZEU1V01RZDNEYXQ1M3NXU2I5M3RlVUhIQjNGS2JkZi1jZnY5OVpPRl84aEg4SzZwRDVKalVmUS1HY3l6U0duQU5Xa0pZVXRQaThXTHZua0Z0aTM4NVN4TnUw?oc=5"
   },
   "finance": {
-    "title": "BCE, BoE e BoJ verso il rialzo dei tassi. La Fed può tagliare. La previsione di ING sulle banche centrali - ing think",
+    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHFSY0cweTJWTjFnSjExNjF2XzYwTWc5VXBOc0h2LVhzZnFuaVh2Tnhld0wwajNBRkdZWGs5Wm1WTWQ0RkxmMEdXbVFpYnctUDJXSjJ6dWtiSi1qeEFhVHJrbU10OXdLYlpVNjZRaUp3QmRZN1B6amdETXpkZXZndlZXSWFfRTJWbzdfTE9UMA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JXSEpKWWdINzkzVU9vaGRsd3o1XzlDNUxwUktNTS1TSXlDUXhBUjBlZE5hQy1jNUlTREoyUWdkOS1jS2UyNVlxVDk1UkIzOEpuNW1RZ21yNm5vaGFkb1lYQ2NSRzY4UmdmWmxjOVRobmV3T2dzbkZoTzJqaFFiVlFPZWNjVkZpWHJmRTM1dDkzeTYzZWhNRw?oc=5"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
