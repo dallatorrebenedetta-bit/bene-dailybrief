@@ -1,5 +1,5 @@
 {
-  "date": "01 December 2026",
+  "date": "03 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -25,38 +25,38 @@
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,404",
-      "detail": "+1.46%"
+      "value": "7,401",
+      "detail": "+0.77%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,800",
-      "detail": "+2.78%"
+      "value": "24,689",
+      "detail": "+0.86%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0865",
-      "detail": "-0.62%"
+      "value": "1.0819",
+      "detail": "-0.36%"
     },
     {
       "name": "Oro",
-      "value": "$3,629.70",
-      "detail": "-0.98%"
+      "value": "$3,689.40",
+      "detail": "+1.70%"
     },
     {
       "name": "Brent",
-      "value": "$92.00",
-      "detail": "-3.83%"
+      "value": "$92.52",
+      "detail": "-2.39%"
     },
     {
       "name": "Bitcoin",
-      "value": "$59,596",
-      "detail": "+0.10%"
+      "value": "$59,099",
+      "detail": "+0.39%"
     },
     {
       "name": "VIX",
-      "value": "19.26",
-      "detail": "-12.30%"
+      "value": "18.38",
+      "detail": "-4.57%"
     }
   ],
   "ai": {
@@ -68,7 +68,7 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkzUFQwYXFmM2NpU1ZHV2xYRFRKOUJjZVc4enBETDYtTmRrX1JlR25WaDBpYm9ELUt6bERwZEU1V01RZDNEYXQ1M3NXU2I5M3RlVUhIQjNGS2JkZi1jZnY5OVpPRl84aEg4SzZwRDVKalVmUS1HY3l6U0duQU5Xa0pZVXRQaThXTHZua0Z0aTM4NVN4TnUw?oc=5"
   },
   "finance": {
-    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
+    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ing think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
