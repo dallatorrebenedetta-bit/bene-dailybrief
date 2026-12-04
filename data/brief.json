@@ -1,74 +1,74 @@
 {
-  "date": "03 December 2026",
+  "date": "04 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
   },
   "topStories": [
     {
-      "title": "Russia's central bank signals rates to come down further after surprise 50bp cut",
+      "title": "ECB criticises Italy over budget measures affecting banks",
       "category": "Top Story",
       "source": "Reuters",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNNTVBoOFdMV2RVSFg5R1FjdzExdjJoajdyVW9yb0k5SlRkVHNLdmRza2pDcUFzNkx6cUJ2TlZuV0hPN0E4andJUmxqczYtcS04bzVGRV9WZmRSTGYxNTZvNzYtdV9EU0J5OW9wVGNyTzN5QldmTHRSVGtZVVBZQ2lUUGZzUkNKYmJ6RXVRdnFyY2k3M01WajlfZXNZNWhxTGEwZnF5MU80ZGJQaU1r?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1FhVXZYUElCM04yU0ZfNnhXeWZfUU45R1BoOUV5dC0wU1Z5OUZSbnk4NENKR19VYmFBVnZ6VXRzLUtCXzhYQ2poM3BXWlloU2NaZng4a2t3WldxRlY3aTJKZWs3cDd5ekxCYXVyelVGLXdMZnBIejF4VmNRcUtpeWs1V0RnbkxMaE1kMThRNVFhakowMV9SSFV0ejhFRjQ5Z3VleVo0ei14Q2owS0FF?oc=5"
     },
     {
-      "title": "eGain for Amazon Connect Customer offre conoscenze affidabili basate sull’IA a entrambi gli interlocutori della chiamata – Company Announcement - FT.com",
+      "title": "Il Gruppo Vaudoise detiene ora il 100% della Procimmo Group SA – Company Announcement",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkzUFQwYXFmM2NpU1ZHV2xYRFRKOUJjZVc4enBETDYtTmRrX1JlR25WaDBpYm9ELUt6bERwZEU1V01RZDNEYXQ1M3NXU2I5M3RlVUhIQjNGS2JkZi1jZnY5OVpPRl84aEg4SzZwRDVKalVmUS1HY3l6U0duQU5Xa0pZVXRQaThXTHZua0Z0aTM4NVN4TnUw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdU0yMXlMb3ZBcTV4MlhQWXZXQUJrODc1Zkl0Z1ZpeF84OXp0YmxLQW94SElMenlTc19pWnlVSnhRWGNLUjJXV215aDJhLTFTU05rVEZiQTdtRWNtQ3o1UERQWVFwckkzUkx5ajY5aFRpMlNwOEJ0WXFrR2dRZUFoRkVXb2k0M3Y0bC1lT2RxRm1qYVBvS2JycTBvZUhPdWliNXA0RjhSMVJGdw?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,401",
-      "detail": "+0.77%"
+      "value": "7,406",
+      "detail": "+0.02%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,689",
-      "detail": "+0.86%"
+      "value": "24,773",
+      "detail": "-0.11%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0819",
-      "detail": "-0.36%"
+      "value": "1.0811",
+      "detail": "-0.30%"
     },
     {
       "name": "Oro",
-      "value": "$3,689.40",
-      "detail": "+1.70%"
+      "value": "$3,685.80",
+      "detail": "-2.26%"
     },
     {
       "name": "Brent",
-      "value": "$92.52",
-      "detail": "-2.39%"
+      "value": "$89.18",
+      "detail": "-4.05%"
     },
     {
       "name": "Bitcoin",
-      "value": "$59,099",
-      "detail": "+0.39%"
+      "value": "$51,603",
+      "detail": "-2.20%"
     },
     {
       "name": "VIX",
-      "value": "18.38",
-      "detail": "-4.57%"
+      "value": "18.46",
+      "detail": "+0.44%"
     }
   ],
   "ai": {
-    "title": "eGain for Amazon Connect Customer offre conoscenze affidabili basate sull’IA a entrambi gli interlocutori della chiamata – Company Announcement - FT.com",
+    "title": "Il Gruppo Vaudoise detiene ora il 100% della Procimmo Group SA – Company Announcement",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkzUFQwYXFmM2NpU1ZHV2xYRFRKOUJjZVc4enBETDYtTmRrX1JlR25WaDBpYm9ELUt6bERwZEU1V01RZDNEYXQ1M3NXU2I5M3RlVUhIQjNGS2JkZi1jZnY5OVpPRl84aEg4SzZwRDVKalVmUS1HY3l6U0duQU5Xa0pZVXRQaThXTHZua0Z0aTM4NVN4TnUw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdU0yMXlMb3ZBcTV4MlhQWXZXQUJrODc1Zkl0Z1ZpeF84OXp0YmxLQW94SElMenlTc19pWnlVSnhRWGNLUjJXV215aDJhLTFTU05rVEZiQTdtRWNtQ3o1UERQWVFwckkzUkx5ajY5aFRpMlNwOEJ0WXFrR2dRZUFoRkVXb2k0M3Y0bC1lT2RxRm1qYVBvS2JycTBvZUhPdWliNXA0RjhSMVJGdw?oc=5"
   },
   "finance": {
-    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ing think",
+    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
@@ -84,12 +84,12 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRic2hCaFhhb3VjYmpUT3A0c1RpNGkwTjlmek5CeW9YT1hTQmFsaHB4eEdfYmdiYkg5X1hnNUk1d0dGaU1Qa2ZsMERiTXVja1Y4aGNPYnFuM0o0eXlrdzVoTE9WZ2RDQkR4Qml5WHROTGZua1BJSXJySXRYSDZNQi1Qbk4ydGhjNGdwaS1UakdRb3lrUy1kelpteXV2ZzF0cTdqUGJhQQ?oc=5"
   },
   "business": {
-    "title": "Magnum Shares Surge on Robust Sales",
+    "title": "Le aziende adattano le strategie tra AI, tassi e supply chain",
     "category": "Business",
     "source": "Wall Street Journal",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk9ta1dBWk9JMUMxRHpkaHlmcnY4dVlsTFVuUmdQbzRNMW8zdWx3XzJMRS0yRW94aWsydDVYQUdOUkVoajRJRjcxbUJxOGJKN0ttS3JnWVhtaTNSX1RfWEFRNHd3d3BwdmhSSGYyM1FCUUJCN1BZQm02YlpoX0QwTkdCX2JBQzc3WkwtQ0tQWU1SU0NuQXlSS2N3X0ZPcUM0cXc?oc=5"
+    "url": "#"
   },
   "deepRead": {
     "title": "Time for a double dip?",
