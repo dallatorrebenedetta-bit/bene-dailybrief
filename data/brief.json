@@ -1,17 +1,17 @@
 {
-  "date": "05 December 2026",
+  "date": "06 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
   },
   "topStories": [
     {
-      "title": "Italy to align its levy on small parcels with EU scheme, economy minister says",
+      "title": "Russia's central bank signals rates to come down further after surprise 50bp cut",
       "category": "Top Story",
       "source": "Reuters",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkladlh5RERURjhNejFkMVF6eTFLTFdxTUQxRDBjcWNjUm81U1paUUFkMzZ2dlpMUkxTSUNfR2lIZElnaDdMa3RuaW9rZW1iUTBNMXJ5aFlfNmU4NzBRZzVMdzBWRFBiVFBnMi0wUHNvRUE1WDRxRkdDQW92bTRLYzhqTTNWSFY4TUxmUzEtZWpwT2YwRVlYcEZJaTFfNGhHczdHSlozX0RCSFRQdHNJbjJrcFRKVFJPakM4TFhLUjdTa0hMdEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNNTVBoOFdMV2RVSFg5R1FjdzExdjJoajdyVW9yb0k5SlRkVHNLdmRza2pDcUFzNkx6cUJ2TlZuV0hPN0E4andJUmxqczYtcS04bzVGRV9WZmRSTGYxNTZvNzYtdV9EU0J5OW9wVGNyTzN5QldmTHRSVGtZVVBZQ2lUUGZzUkNKYmJ6RXVRdnFyY2k3M01WajlfZXNZNWhxTGEwZnF5MU80ZGJQaU1r?oc=5"
     },
     {
       "title": "Cambio in seno al consiglio d'amministrazione a maggio 2027 – Company Announcement",
@@ -41,17 +41,17 @@
     {
       "name": "Oro",
       "value": "$3,783.30",
-      "detail": "+0.33%"
+      "detail": "+0.00%"
     },
     {
       "name": "Brent",
       "value": "$91.63",
-      "detail": "-1.41%"
+      "detail": "+0.00%"
     },
     {
       "name": "Bitcoin",
-      "value": "$42,396",
-      "detail": "-6.53%"
+      "value": "$45,870",
+      "detail": "+6.63%"
     },
     {
       "name": "VIX",
