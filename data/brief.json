@@ -1,5 +1,5 @@
 {
-  "date": "06 December 2026",
+  "date": "07 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -14,58 +14,58 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNNTVBoOFdMV2RVSFg5R1FjdzExdjJoajdyVW9yb0k5SlRkVHNLdmRza2pDcUFzNkx6cUJ2TlZuV0hPN0E4andJUmxqczYtcS04bzVGRV9WZmRSTGYxNTZvNzYtdV9EU0J5OW9wVGNyTzN5QldmTHRSVGtZVVBZQ2lUUGZzUkNKYmJ6RXVRdnFyY2k3M01WajlfZXNZNWhxTGEwZnF5MU80ZGJQaU1r?oc=5"
     },
     {
-      "title": "Cambio in seno al consiglio d'amministrazione a maggio 2027 – Company Announcement",
+      "title": "Letter: Plenty of women (and not a few men) won’t run at night",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHA0WWl6WDRzRVBJNzNWNGhFQi1fNUtrTFdkMnpWSklhcHR2Rk9WdlNFWUNVZ29jX0VVd1UxcmlYZDkxTjEtczcxcS12M0w2SEF2M2JfVDFnYWVOU0tnNE53QWctSjNUbU1mbUVVNWotaHFYS0pST0w2SEJvcElhWVlBTTdtOE9tZkRlR1VNdUp3VktGODlLS2hoN0d5U3JzVXVHbA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DZkFRazlQTWFoOW9FM0RsYkZldEtBWVF6OWFNNVN3eGNUQ01tV1U1dHUzN0taZlBIdTFyU0JtaDhGUXNYeDN6UGgteTBzSksyN05QdDY3LU1Vck5KdjlfOFRvRHV3SXp5MFIyUm5ickY?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,297",
-      "detail": "-1.41%"
+      "value": "7,219",
+      "detail": "-2.53%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,187",
-      "detail": "-2.03%"
+      "value": "23,804",
+      "detail": "-3.91%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0830",
-      "detail": "-0.13%"
+      "value": "1.0872",
+      "detail": "+0.55%"
     },
     {
       "name": "Oro",
-      "value": "$3,783.30",
-      "detail": "+0.00%"
+      "value": "$3,782.70",
+      "detail": "-0.02%"
     },
     {
       "name": "Brent",
-      "value": "$91.63",
-      "detail": "+0.00%"
+      "value": "$91.46",
+      "detail": "-0.19%"
     },
     {
       "name": "Bitcoin",
-      "value": "$45,870",
-      "detail": "+6.63%"
+      "value": "$47,598",
+      "detail": "+2.56%"
     },
     {
       "name": "VIX",
-      "value": "21.67",
-      "detail": "+17.39%"
+      "value": "23.45",
+      "detail": "+8.21%"
     }
   ],
   "ai": {
-    "title": "Cambio in seno al consiglio d'amministrazione a maggio 2027 – Company Announcement",
+    "title": "Letter: Plenty of women (and not a few men) won’t run at night",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHA0WWl6WDRzRVBJNzNWNGhFQi1fNUtrTFdkMnpWSklhcHR2Rk9WdlNFWUNVZ29jX0VVd1UxcmlYZDkxTjEtczcxcS12M0w2SEF2M2JfVDFnYWVOU0tnNE53QWctSjNUbU1mbUVVNWotaHFYS0pST0w2SEJvcElhWVlBTTdtOE9tZkRlR1VNdUp3VktGODlLS2hoN0d5U3JzVXVHbA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DZkFRazlQTWFoOW9FM0RsYkZldEtBWVF6OWFNNVN3eGNUQ01tV1U1dHUzN0taZlBIdTFyU0JtaDhGUXNYeDN6UGgteTBzSksyN05QdDY3LU1Vck5KdjlfOFRvRHV3SXp5MFIyUm5ickY?oc=5"
   },
   "finance": {
     "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
@@ -84,12 +84,12 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRic2hCaFhhb3VjYmpUT3A0c1RpNGkwTjlmek5CeW9YT1hTQmFsaHB4eEdfYmdiYkg5X1hnNUk1d0dGaU1Qa2ZsMERiTXVja1Y4aGNPYnFuM0o0eXlrdzVoTE9WZ2RDQkR4Qml5WHROTGZua1BJSXJySXRYSDZNQi1Qbk4ydGhjNGdwaS1UakdRb3lrUy1kelpteXV2ZzF0cTdqUGJhQQ?oc=5"
   },
   "business": {
-    "title": "Magnum Shares Surge on Robust Sales",
+    "title": "Le aziende adattano le strategie tra AI, tassi e supply chain",
     "category": "Business",
     "source": "Wall Street Journal",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk9ta1dBWk9JMUMxRHpkaHlmcnY4dVlsTFVuUmdQbzRNMW8zdWx3XzJMRS0yRW94aWsydDVYQUdOUkVoajRJRjcxbUJxOGJKN0ttS3JnWVhtaTNSX1RfWEFRNHd3d3BwdmhSSGYyM1FCUUJCN1BZQm02YlpoX0QwTkdCX2JBQzc3WkwtQ0tQWU1SU0NuQXlSS2N3X0ZPcUM0cXc?oc=5"
+    "url": "#"
   },
   "deepRead": {
     "title": "Time for a double dip?",
