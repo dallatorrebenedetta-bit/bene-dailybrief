@@ -1,17 +1,17 @@
 {
-  "date": "10 December 2026",
+  "date": "11 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
   },
   "topStories": [
     {
-      "title": "Russia's central bank signals rates to come down further after surprise 50bp cut",
+      "title": "Italy says EU has to weigh inflation when assessing budget deviations",
       "category": "Top Story",
       "source": "Reuters",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNNTVBoOFdMV2RVSFg5R1FjdzExdjJoajdyVW9yb0k5SlRkVHNLdmRza2pDcUFzNkx6cUJ2TlZuV0hPN0E4andJUmxqczYtcS04bzVGRV9WZmRSTGYxNTZvNzYtdV9EU0J5OW9wVGNyTzN5QldmTHRSVGtZVVBZQ2lUUGZzUkNKYmJ6RXVRdnFyY2k3M01WajlfZXNZNWhxTGEwZnF5MU80ZGJQaU1r?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
     },
     {
       "title": "Generali CEO on the insurer that became Italy’s biggest prize",
@@ -25,38 +25,38 @@
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,056",
-      "detail": "-2.77%"
+      "value": "7,066",
+      "detail": "-2.64%"
     },
     {
       "name": "Nasdaq",
-      "value": "23,368",
-      "detail": "-2.74%"
+      "value": "23,588",
+      "detail": "-1.98%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0767",
-      "detail": "-0.91%"
+      "value": "1.0787",
+      "detail": "-0.96%"
     },
     {
       "name": "Oro",
-      "value": "$3,724.00",
-      "detail": "-2.05%"
+      "value": "$3,748.90",
+      "detail": "+0.08%"
     },
     {
       "name": "Brent",
-      "value": "$89.97",
-      "detail": "+0.30%"
+      "value": "$82.79",
+      "detail": "-8.19%"
     },
     {
       "name": "Bitcoin",
-      "value": "$47,398",
-      "detail": "-5.99%"
+      "value": "$46,731",
+      "detail": "-0.31%"
     },
     {
       "name": "VIX",
-      "value": "25.84",
-      "detail": "+24.65%"
+      "value": "23.25",
+      "detail": "-11.36%"
     }
   ],
   "ai": {
