@@ -25,38 +25,38 @@
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "6,893",
-      "detail": "-2.44%"
+      "value": "6,903",
+      "detail": "-1.17%"
     },
     {
       "name": "Nasdaq",
-      "value": "23,106",
-      "detail": "-2.04%"
+      "value": "23,176",
+      "detail": "-0.57%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0764",
-      "detail": "+0.20%"
+      "value": "1.0697",
+      "detail": "-0.43%"
     },
     {
       "name": "Oro",
-      "value": "$3,718.90",
-      "detail": "+0.79%"
+      "value": "$3,651.40",
+      "detail": "-2.32%"
     },
     {
       "name": "Brent",
-      "value": "$81.75",
-      "detail": "-3.57%"
+      "value": "$83.89",
+      "detail": "+0.87%"
     },
     {
       "name": "Bitcoin",
-      "value": "$44,388",
-      "detail": "+0.34%"
+      "value": "$42,723",
+      "detail": "-3.42%"
     },
     {
       "name": "VIX",
-      "value": "25.40",
-      "detail": "+3.21%"
+      "value": "24.64",
+      "detail": "-2.99%"
     }
   ],
   "ai": {
@@ -68,12 +68,12 @@
     "url": "#"
   },
   "finance": {
-    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
+    "title": "Banche centrali caute su inflazione e tassi",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JXSEpKWWdINzkzVU9vaGRsd3o1XzlDNUxwUktNTS1TSXlDUXhBUjBlZE5hQy1jNUlTREoyUWdkOS1jS2UyNVlxVDk1UkIzOEpuNW1RZ21yNm5vaGFkb1lYQ2NSRzY4UmdmWmxjOVRobmV3T2dzbkZoTzJqaFFiVlFPZWNjVkZpWHJmRTM1dDkzeTYzZWhNRw?oc=5"
+    "url": "#"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
