@@ -1,5 +1,5 @@
 {
-  "date": "14 December 2026",
+  "date": "16 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -14,58 +14,58 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
     },
     {
-      "title": "The environmental cost of AI",
+      "title": "Generali CEO on the insurer that became Italy’s biggest prize",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUpkQkVyanV0QTl3d29Vcm5BLU5SbHV4TnVWNmlMSE54UHRiSEpwSjY2WWVJRDEyQkJMd1J6Y183eWk2el9QQVpQMGlQWFVyM28xTWY2Z3N3bmp1S3NUX0pRTmdVOXdIcEVfQl9CcVBuNm5ndF9iM2R3R3FvNlZ3S1gwZF8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "6,985",
-      "detail": "-0.88%"
+      "value": "6,893",
+      "detail": "-2.44%"
     },
     {
       "name": "Nasdaq",
-      "value": "23,309",
-      "detail": "-0.11%"
+      "value": "23,106",
+      "detail": "-2.04%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0745",
-      "detail": "-0.16%"
+      "value": "1.0764",
+      "detail": "+0.20%"
     },
     {
       "name": "Oro",
-      "value": "$3,682.90",
-      "detail": "-1.62%"
+      "value": "$3,718.90",
+      "detail": "+0.79%"
     },
     {
       "name": "Brent",
-      "value": "$84.74",
-      "detail": "-0.04%"
+      "value": "$81.75",
+      "detail": "-3.57%"
     },
     {
       "name": "Bitcoin",
-      "value": "$46,395",
-      "detail": "-2.50%"
+      "value": "$44,388",
+      "detail": "+0.34%"
     },
     {
       "name": "VIX",
-      "value": "24.61",
-      "detail": "+5.85%"
+      "value": "25.40",
+      "detail": "+3.21%"
     }
   ],
   "ai": {
-    "title": "The environmental cost of AI",
+    "title": "L’AI resta un tema centrale per tecnologia e mercati",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUpkQkVyanV0QTl3d29Vcm5BLU5SbHV4TnVWNmlMSE54UHRiSEpwSjY2WWVJRDEyQkJMd1J6Y183eWk2el9QQVpQMGlQWFVyM28xTWY2Z3N3bmp1S3NUX0pRTmdVOXdIcEVfQl9CcVBuNm5ndF9iM2R3R3FvNlZ3S1gwZF8?oc=5"
+    "url": "#"
   },
   "finance": {
     "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
