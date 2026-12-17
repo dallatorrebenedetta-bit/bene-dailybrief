@@ -1,5 +1,5 @@
 {
-  "date": "16 December 2026",
+  "date": "17 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -25,55 +25,55 @@
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "6,903",
-      "detail": "-1.17%"
+      "value": "6,974",
+      "detail": "-0.15%"
     },
     {
       "name": "Nasdaq",
-      "value": "23,176",
-      "detail": "-0.57%"
+      "value": "23,448",
+      "detail": "+0.60%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0697",
-      "detail": "-0.43%"
+      "value": "1.0705",
+      "detail": "-0.51%"
     },
     {
       "name": "Oro",
-      "value": "$3,651.40",
-      "detail": "-2.32%"
+      "value": "$3,697.80",
+      "detail": "+1.62%"
     },
     {
       "name": "Brent",
-      "value": "$83.89",
-      "detail": "+0.87%"
+      "value": "$86.16",
+      "detail": "-0.02%"
     },
     {
       "name": "Bitcoin",
-      "value": "$42,723",
-      "detail": "-3.42%"
+      "value": "$45,777",
+      "detail": "+4.07%"
     },
     {
       "name": "VIX",
-      "value": "24.64",
-      "detail": "-2.99%"
+      "value": "21.96",
+      "detail": "-7.61%"
     }
   ],
   "ai": {
-    "title": "L’AI resta un tema centrale per tecnologia e mercati",
+    "title": "Generali CEO on the insurer that became Italy’s biggest prize",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
   },
   "finance": {
-    "title": "Banche centrali caute su inflazione e tassi",
+    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JXSEpKWWdINzkzVU9vaGRsd3o1XzlDNUxwUktNTS1TSXlDUXhBUjBlZE5hQy1jNUlTREoyUWdkOS1jS2UyNVlxVDk1UkIzOEpuNW1RZ21yNm5vaGFkb1lYQ2NSRzY4UmdmWmxjOVRobmV3T2dzbkZoTzJqaFFiVlFPZWNjVkZpWHJmRTM1dDkzeTYzZWhNRw?oc=5"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
