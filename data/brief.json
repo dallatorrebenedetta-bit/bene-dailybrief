@@ -1,5 +1,5 @@
 {
-  "date": "19 December 2026",
+  "date": "20 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -41,17 +41,17 @@
     {
       "name": "Oro",
       "value": "$3,677.90",
-      "detail": "-1.52%"
+      "detail": "+0.00%"
     },
     {
       "name": "Brent",
       "value": "$87.80",
-      "detail": "-2.07%"
+      "detail": "-2.47%"
     },
     {
       "name": "Bitcoin",
-      "value": "$46,892",
-      "detail": "+2.60%"
+      "value": "$46,340",
+      "detail": "-1.50%"
     },
     {
       "name": "VIX",
@@ -68,12 +68,12 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
   },
   "finance": {
-    "title": "La BCE alza le previsioni d’inflazione più dei tassi e l’euro si rafforza - www.tmgm.com",
+    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTzdHbkxoYVNQOW5DQWw3V1E1VXNTWEZ5UjJVZWIyWjhueDNDLThpSDg3aVQ3cWMtcWxlWmYtNG5iUVVnNkgySWNtNTY4Zkl0MHlhaG9sclBJSXVCN0NGNjFPN1hFbTdNanRyUHljSllXNFMxTHJRMVVRLUVOY3YyNFpMUUxpcWpmUnlFMHAtcUhyZjB0dWtfdUN6Rk1FLVYtVnBtWjBGWkZWcHF4OHVJMm90TTNPZUFMXzI4VGpTUkp0NGNlUUNyNXBNMkI5ZTQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JXSEpKWWdINzkzVU9vaGRsd3o1XzlDNUxwUktNTS1TSXlDUXhBUjBlZE5hQy1jNUlTREoyUWdkOS1jS2UyNVlxVDk1UkIzOEpuNW1RZ21yNm5vaGFkb1lYQ2NSRzY4UmdmWmxjOVRobmV3T2dzbkZoTzJqaFFiVlFPZWNjVkZpWHJmRTM1dDkzeTYzZWhNRw?oc=5"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
