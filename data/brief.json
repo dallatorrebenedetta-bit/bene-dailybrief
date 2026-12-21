@@ -1,5 +1,5 @@
 {
-  "date": "20 December 2026",
+  "date": "21 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -35,28 +35,28 @@
     },
     {
       "name": "EUR/USD",
-      "value": "1.0669",
-      "detail": "-0.03%"
+      "value": "1.0711",
+      "detail": "-0.19%"
     },
     {
       "name": "Oro",
-      "value": "$3,677.90",
-      "detail": "+0.00%"
+      "value": "$3,657.10",
+      "detail": "-0.57%"
     },
     {
       "name": "Brent",
-      "value": "$87.80",
-      "detail": "-2.47%"
+      "value": "$88.19",
+      "detail": "+0.44%"
     },
     {
       "name": "Bitcoin",
-      "value": "$46,340",
-      "detail": "-1.50%"
+      "value": "$44,987",
+      "detail": "-3.06%"
     },
     {
       "name": "VIX",
-      "value": "17.39",
-      "detail": "-14.67%"
+      "value": "17.58",
+      "detail": "+1.09%"
     }
   ],
   "ai": {
@@ -68,12 +68,12 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
   },
   "finance": {
-    "title": "Banche centrali, la previsione di ING su Fed, BCE, BoE e BoJ di settembre 2026 - ING Think",
+    "title": "Fed, BCE e BoE: pausa, o tagli in arrivo? La nostra previsione - ING Think",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JXSEpKWWdINzkzVU9vaGRsd3o1XzlDNUxwUktNTS1TSXlDUXhBUjBlZE5hQy1jNUlTREoyUWdkOS1jS2UyNVlxVDk1UkIzOEpuNW1RZ21yNm5vaGFkb1lYQ2NSRzY4UmdmWmxjOVRobmV3T2dzbkZoTzJqaFFiVlFPZWNjVkZpWHJmRTM1dDkzeTYzZWhNRw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmJ3TWJHcXUtTVpqcGY0aFlLUTQyYnVOekp5WHBvTjBHNndzVm9kUnZBdDRKdUdfUGxoTGhLXy1KSTJsX0xJQk5qSUZfTTdXcW1LN2RMaGo3NzFnSlRKYThMMzBZcGtHdmhkU1dqSndwbWxuX0pXdk8tcHdaRUVWU0FfeDdocTNyYTg3Y0hmdGFyUQ?oc=5"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
