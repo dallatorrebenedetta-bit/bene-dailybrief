@@ -1,5 +1,5 @@
 {
-  "date": "22 December 2026",
+  "date": "23 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -14,58 +14,58 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
     },
     {
-      "title": "Generali CEO on the insurer that became Italy’s biggest prize",
+      "title": "La Vaudoise Assicurazioni ha subìto un furto di dati – Company Announcement",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmhUZG9uZU9xYjJpM19nYUV4bVh2ajctRVZZOEZHa0htOTNaeTdkWW1jU0VSSzRXbV91bmx5TUlTNW9EQ0laTlNvM0NMVmY2bUJXcFN6OUkyVC15dl9odU5CdlV2T0xIMFgxdUdLaWVvU2ZnUHpaZlctRWFiZ3FzNzg2aXhmYXNRSDVVSXEyeGZZeE5jSWt3ZC04MldwYnpTUy13TlNvLTRTQQ?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,349",
-      "detail": "+2.12%"
+      "value": "7,318",
+      "detail": "+0.23%"
     },
     {
       "name": "Nasdaq",
-      "value": "25,017",
-      "detail": "+2.45%"
+      "value": "24,746",
+      "detail": "-0.57%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0704",
-      "detail": "+0.22%"
+      "value": "1.0684",
+      "detail": "-0.21%"
     },
     {
       "name": "Oro",
-      "value": "$3,606.60",
-      "detail": "-0.81%"
+      "value": "$3,617.40",
+      "detail": "+0.28%"
     },
     {
       "name": "Brent",
-      "value": "$89.77",
-      "detail": "-0.93%"
+      "value": "$88.63",
+      "detail": "-5.61%"
     },
     {
       "name": "Bitcoin",
-      "value": "$45,415",
-      "detail": "+0.96%"
+      "value": "$47,185",
+      "detail": "-1.66%"
     },
     {
       "name": "VIX",
-      "value": "17.71",
-      "detail": "+4.18%"
+      "value": "17.24",
+      "detail": "-0.63%"
     }
   ],
   "ai": {
-    "title": "Generali CEO on the insurer that became Italy’s biggest prize",
+    "title": "La Vaudoise Assicurazioni ha subìto un furto di dati – Company Announcement",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmhUZG9uZU9xYjJpM19nYUV4bVh2ajctRVZZOEZHa0htOTNaeTdkWW1jU0VSSzRXbV91bmx5TUlTNW9EQ0laTlNvM0NMVmY2bUJXcFN6OUkyVC15dl9odU5CdlV2T0xIMFgxdUdLaWVvU2ZnUHpaZlctRWFiZ3FzNzg2aXhmYXNRSDVVSXEyeGZZeE5jSWt3ZC04MldwYnpTUy13TlNvLTRTQQ?oc=5"
   },
   "finance": {
     "title": "La BCE aumenta i tassi e alza le stime di inflazione - Morningstar",
@@ -84,12 +84,12 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRic2hCaFhhb3VjYmpUT3A0c1RpNGkwTjlmek5CeW9YT1hTQmFsaHB4eEdfYmdiYkg5X1hnNUk1d0dGaU1Qa2ZsMERiTXVja1Y4aGNPYnFuM0o0eXlrdzVoTE9WZ2RDQkR4Qml5WHROTGZua1BJSXJySXRYSDZNQi1Qbk4ydGhjNGdwaS1UakdRb3lrUy1kelpteXV2ZzF0cTdqUGJhQQ?oc=5"
   },
   "business": {
-    "title": "Magnum Shares Surge on Robust Sales",
+    "title": "Le aziende adattano le strategie tra AI, tassi e supply chain",
     "category": "Business",
     "source": "Wall Street Journal",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk9ta1dBWk9JMUMxRHpkaHlmcnY4dVlsTFVuUmdQbzRNMW8zdWx3XzJMRS0yRW94aWsydDVYQUdOUkVoajRJRjcxbUJxOGJKN0ttS3JnWVhtaTNSX1RfWEFRNHd3d3BwdmhSSGYyM1FCUUJCN1BZQm02YlpoX0QwTkdCX2JBQzc3WkwtQ0tQWU1SU0NuQXlSS2N3X0ZPcUM0cXc?oc=5"
+    "url": "#"
   },
   "deepRead": {
     "title": "Time for a double dip?",
