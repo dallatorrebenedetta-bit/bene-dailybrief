@@ -1,79 +1,79 @@
 {
-  "date": "23 December 2026",
+  "date": "24 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
   },
   "topStories": [
     {
-      "title": "Italy says EU has to weigh inflation when assessing budget deviations",
+      "title": "I mercati seguono banche centrali e dati macro",
       "category": "Top Story",
       "source": "Reuters",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
+      "url": "#"
     },
     {
-      "title": "La Vaudoise Assicurazioni ha subìto un furto di dati – Company Announcement",
+      "title": "L’intelligenza artificiale resta al centro degli investimenti",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmhUZG9uZU9xYjJpM19nYUV4bVh2ajctRVZZOEZHa0htOTNaeTdkWW1jU0VSSzRXbV91bmx5TUlTNW9EQ0laTlNvM0NMVmY2bUJXcFN6OUkyVC15dl9odU5CdlV2T0xIMFgxdUdLaWVvU2ZnUHpaZlctRWFiZ3FzNzg2aXhmYXNRSDVVSXEyeGZZeE5jSWt3ZC04MldwYnpTUy13TlNvLTRTQQ?oc=5"
+      "url": "#"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,318",
-      "detail": "+0.23%"
+      "value": "7,378",
+      "detail": "+0.40%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,746",
-      "detail": "-0.57%"
+      "value": "25,029",
+      "detail": "+0.05%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0684",
-      "detail": "-0.21%"
+      "value": "1.0694",
+      "detail": "-0.08%"
     },
     {
       "name": "Oro",
-      "value": "$3,617.40",
-      "detail": "+0.28%"
+      "value": "$3,659.40",
+      "detail": "+1.44%"
     },
     {
       "name": "Brent",
-      "value": "$88.63",
-      "detail": "-5.61%"
+      "value": "$88.40",
+      "detail": "-5.86%"
     },
     {
       "name": "Bitcoin",
-      "value": "$47,185",
-      "detail": "-1.66%"
+      "value": "$48,222",
+      "detail": "+2.60%"
     },
     {
       "name": "VIX",
-      "value": "17.24",
-      "detail": "-0.63%"
+      "value": "15.56",
+      "detail": "-0.77%"
     }
   ],
   "ai": {
-    "title": "La Vaudoise Assicurazioni ha subìto un furto di dati – Company Announcement",
+    "title": "L’AI resta un tema centrale per tecnologia e mercati",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmhUZG9uZU9xYjJpM19nYUV4bVh2ajctRVZZOEZHa0htOTNaeTdkWW1jU0VSSzRXbV91bmx5TUlTNW9EQ0laTlNvM0NMVmY2bUJXcFN6OUkyVC15dl9odU5CdlV2T0xIMFgxdUdLaWVvU2ZnUHpaZlctRWFiZ3FzNzg2aXhmYXNRSDVVSXEyeGZZeE5jSWt3ZC04MldwYnpTUy13TlNvLTRTQQ?oc=5"
+    "url": "#"
   },
   "finance": {
-    "title": "La BCE aumenta i tassi e alza le stime di inflazione - Morningstar",
+    "title": "Banche centrali caute su inflazione e tassi",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU5RaXk0ejVjNWhkNlRGZlBPYU5XckRzR0lFOFdIX3oyRmFFSDdaUW13Ym5TbzlDS3ZZeHBFTVdSa1laWHZiV1pFbGxzb2xHSkRBR21NRG1FdmpWWGZWam9Va2FDcWJhUUxlVm5QUF9HYUktNW5FV3NMeG1nTnZxb2hyakJhMDJmUllxNEtQMzNHd0IzZmdPdlRHTQ?oc=5"
+    "url": "#"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
@@ -84,19 +84,19 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRic2hCaFhhb3VjYmpUT3A0c1RpNGkwTjlmek5CeW9YT1hTQmFsaHB4eEdfYmdiYkg5X1hnNUk1d0dGaU1Qa2ZsMERiTXVja1Y4aGNPYnFuM0o0eXlrdzVoTE9WZ2RDQkR4Qml5WHROTGZua1BJSXJySXRYSDZNQi1Qbk4ydGhjNGdwaS1UakdRb3lrUy1kelpteXV2ZzF0cTdqUGJhQQ?oc=5"
   },
   "business": {
-    "title": "Le aziende adattano le strategie tra AI, tassi e supply chain",
+    "title": "Magnum Shares Surge on Robust Sales",
     "category": "Business",
     "source": "Wall Street Journal",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk9ta1dBWk9JMUMxRHpkaHlmcnY4dVlsTFVuUmdQbzRNMW8zdWx3XzJMRS0yRW94aWsydDVYQUdOUkVoajRJRjcxbUJxOGJKN0ttS3JnWVhtaTNSX1RfWEFRNHd3d3BwdmhSSGYyM1FCUUJCN1BZQm02YlpoX0QwTkdCX2JBQzc3WkwtQ0tQWU1SU0NuQXlSS2N3X0ZPcUM0cXc?oc=5"
   },
   "deepRead": {
-    "title": "Time for a double dip?",
+    "title": "Neither banks nor stablecoins will rescue the Treasury market",
     "category": "Approfondimento",
     "source": "The Economist",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wRkNLbTg4RzlWcFM1ZHpleUdxeXFiNzVuU2FBN3A0cDRqdER3RmIxVHVWNmtjYTZtdHFYTl93eV9Ra2xFVWNIalM1clVWRFlReW5ObWJiZjRraDhGTEpB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkZxV3ZIZTcybXd3ZnlsQXZRRUlxWVZUQzZRdHpucjM4Z1cxd2dnYk9CZ0IybjB1cW42Ql9HRndBSkNEMWUtWS1nTWRTTjFJMWtONi1SVUlPNFE3RmtQVHl2cVQwR2RPWmVSZ19rQm4tU2ZkNTZIZVBOV3JWVGI2SlkwbkpBa25iRXgxajQ1dW5hUjU3a3lCME41U25hSzF6Rno5YVpLQ3dkMXFuTjZ1UjN0UQ?oc=5"
   }
 }
