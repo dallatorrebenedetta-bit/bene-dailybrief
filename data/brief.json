@@ -1,79 +1,79 @@
 {
-  "date": "24 December 2026",
+  "date": "25 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
   },
   "topStories": [
     {
-      "title": "I mercati seguono banche centrali e dati macro",
+      "title": "Italy says EU has to weigh inflation when assessing budget deviations",
       "category": "Top Story",
       "source": "Reuters",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "#"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
     },
     {
-      "title": "L’intelligenza artificiale resta al centro degli investimenti",
+      "title": "Generali CEO on the insurer that became Italy’s biggest prize",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "#"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,378",
-      "detail": "+0.40%"
+      "value": "7,431",
+      "detail": "+1.54%"
     },
     {
       "name": "Nasdaq",
-      "value": "25,029",
-      "detail": "+0.05%"
+      "value": "25,187",
+      "detail": "+1.78%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0694",
-      "detail": "-0.08%"
+      "value": "1.0716",
+      "detail": "+0.38%"
     },
     {
       "name": "Oro",
-      "value": "$3,659.40",
-      "detail": "+1.44%"
+      "value": "$3,646.70",
+      "detail": "+0.78%"
     },
     {
       "name": "Brent",
-      "value": "$88.40",
-      "detail": "-5.86%"
+      "value": "$88.22",
+      "detail": "-2.68%"
     },
     {
       "name": "Bitcoin",
-      "value": "$48,222",
-      "detail": "+2.60%"
+      "value": "$50,301",
+      "detail": "+2.26%"
     },
     {
       "name": "VIX",
-      "value": "15.56",
-      "detail": "-0.77%"
+      "value": "14.82",
+      "detail": "+0.00%"
     }
   ],
   "ai": {
-    "title": "L’AI resta un tema centrale per tecnologia e mercati",
+    "title": "Generali CEO on the insurer that became Italy’s biggest prize",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC14emNnVWQxd0hGRElQV2c0cHlvRXdQYlpTSVZDZTNfZWJTOTBJMlo1ODNTRjVHRWRFdzRBTzFQMUl3TmdzSUlERWdxNG93ajFGMXVpSkNuVlJmY1dIM1YydE5Rc3FFUXQ2Znk4U0pGcHp2MTRxbkJCMjVBcHd5WUJUMzA?oc=5"
   },
   "finance": {
-    "title": "Banche centrali caute su inflazione e tassi",
+    "title": "La BCE aumenta i tassi e alza le stime di inflazione - Morningstar",
     "category": "Finanza",
     "source": "ECB / Fed",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU5RaXk0ejVjNWhkNlRGZlBPYU5XckRzR0lFOFdIX3oyRmFFSDdaUW13Ym5TbzlDS3ZZeHBFTVdSa1laWHZiV1pFbGxzb2xHSkRBR21NRG1FdmpWWGZWam9Va2FDcWJhUUxlVm5QUF9HYUktNW5FV3NMeG1nTnZxb2hyakJhMDJmUllxNEtQMzNHd0IzZmdPdlRHTQ?oc=5"
   },
   "geopolitics": {
     "title": "China hits EU dairy with tariffs, broadening trade conflict",
