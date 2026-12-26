@@ -1,5 +1,5 @@
 {
-  "date": "25 December 2026",
+  "date": "26 December 2026",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -35,8 +35,8 @@
     },
     {
       "name": "EUR/USD",
-      "value": "1.0716",
-      "detail": "+0.38%"
+      "value": "1.0704",
+      "detail": "+0.27%"
     },
     {
       "name": "Oro",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Bitcoin",
-      "value": "$50,301",
-      "detail": "+2.26%"
+      "value": "$49,287",
+      "detail": "-1.14%"
     },
     {
       "name": "VIX",
