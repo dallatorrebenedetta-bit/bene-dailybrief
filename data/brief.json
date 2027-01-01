@@ -1,5 +1,5 @@
 {
-  "date": "31 December 2026",
+  "date": "01 January 2027",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -14,58 +14,58 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjdCYldEaEtMVTViZGlzc1NnN0ZEeFlYZFRGcWJjeFBFelBQZUpMUzEzSXJ4MXYxNjF4UVkxWmJWSEQyUWN1U1JsRHBlVGhSTl83NThBankwVW43d1c4eFlicl83N1QzTXVxdG1xbnJFc3FLZFNrcGNhQWNFN05GQzNPQXJ1Rlh2NmFsY0h3RF9xdVJXQThIQmE1YXRuaVEyc0t4MzZwcmJlVUpuWVF4Xw?oc=5"
     },
     {
-      "title": "‘Mussolini’ director Joe Wright: ‘When did anti-fascism become controversial?’",
+      "title": "Europe should learn from Italy",
       "category": "AI & Tecnologia",
       "source": "Financial Times",
       "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
       "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjNSVnluQjlBZzB5XzZmQVJEX2duRnBsbFlPTXp2ellBb1NxODNEQVMxcDhQSUpnZWFMeUJDdWtueDNEaGlkY0xYaDNsMzBnSkRtbmRxMXRydmRqQkNocWVLT3BTX2RjMEZnczVLTnozR2JBWENJdVdZLUtKc2UxZXdpSHU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03N2d6T3YyTVY5NlpWS2dMelMyQ3FVRlhqVXhCNmdONUlGNlRRT1lSYktqRmpCS1B3NWxmYkdCOUw5Q0pKVDNSUklnVWhodTE3NmU2dDVGLVVRZHlyY245NnBySUtfb0NOTzFKYkhYZFE?oc=5"
     }
   ],
   "numbers": [
     {
       "name": "S&P 500",
-      "value": "7,331",
-      "detail": "-1.18%"
+      "value": "7,266",
+      "detail": "-1.73%"
     },
     {
       "name": "Nasdaq",
-      "value": "24,730",
-      "detail": "-1.44%"
+      "value": "24,493",
+      "detail": "-1.78%"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0588",
-      "detail": "-0.39%"
+      "value": "1.0552",
+      "detail": "-0.42%"
     },
     {
       "name": "Oro",
-      "value": "$3,567.00",
-      "detail": "+0.95%"
+      "value": "$3,588.90",
+      "detail": "+1.56%"
     },
     {
       "name": "Brent",
-      "value": "$89.08",
-      "detail": "+2.36%"
+      "value": "$90.26",
+      "detail": "+3.71%"
     },
     {
       "name": "Bitcoin",
-      "value": "$50,954",
-      "detail": "+2.03%"
+      "value": "$49,456",
+      "detail": "+0.27%"
     },
     {
       "name": "VIX",
-      "value": "17.88",
-      "detail": "+6.30%"
+      "value": "17.69",
+      "detail": "+0.00%"
     }
   ],
   "ai": {
-    "title": "‘Mussolini’ director Joe Wright: ‘When did anti-fascism become controversial?’",
+    "title": "Europe should learn from Italy",
     "category": "AI & Tecnologia",
     "source": "Financial Times",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjNSVnluQjlBZzB5XzZmQVJEX2duRnBsbFlPTXp2ellBb1NxODNEQVMxcDhQSUpnZWFMeUJDdWtueDNEaGlkY0xYaDNsMzBnSkRtbmRxMXRydmRqQkNocWVLT3BTX2RjMEZnczVLTnozR2JBWENJdVdZLUtKc2UxZXdpSHU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03N2d6T3YyTVY5NlpWS2dMelMyQ3FVRlhqVXhCNmdONUlGNlRRT1lSYktqRmpCS1B3NWxmYkdCOUw5Q0pKVDNSUklnVWhodTE3NmU2dDVGLVVRZHlyY245NnBySUtfb0NOTzFKYkhYZFE?oc=5"
   },
   "finance": {
     "title": "Fed, BCE e BoE: pausa, o tagli in arrivo? La nostra previsione - ING Think",
@@ -76,12 +76,12 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmJ3TWJHcXUtTVpqcGY0aFlLUTQyYnVOekp5WHBvTjBHNndzVm9kUnZBdDRKdUdfUGxoTGhLXy1KSTJsX0xJQk5qSUZfTTdXcW1LN2RMaGo3NzFnSlRKYThMMzBZcGtHdmhkU1dqSndwbWxuX0pXdk8tcHdaRUVWU0FfeDdocTNyYTg3Y0hmdGFyUQ?oc=5"
   },
   "geopolitics": {
-    "title": "China hits EU dairy with tariffs, broadening trade conflict",
+    "title": "La geopolitica resta una fonte di incertezza per i mercati",
     "category": "Politica & Geopolitica",
     "source": "Reuters",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRic2hCaFhhb3VjYmpUT3A0c1RpNGkwTjlmek5CeW9YT1hTQmFsaHB4eEdfYmdiYkg5X1hnNUk1d0dGaU1Qa2ZsMERiTXVja1Y4aGNPYnFuM0o0eXlrdzVoTE9WZ2RDQkR4Qml5WHROTGZua1BJSXJySXRYSDZNQi1Qbk4ydGhjNGdwaS1UakdRb3lrUy1kelpteXV2ZzF0cTdqUGJhQQ?oc=5"
+    "url": "#"
   },
   "business": {
     "title": "Magnum Shares Surge on Robust Sales",
