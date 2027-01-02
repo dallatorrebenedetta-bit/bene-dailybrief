@@ -1,5 +1,5 @@
 {
-  "date": "01 January 2027",
+  "date": "02 January 2027",
   "theme": {
     "title": "Mercati concentrati su tassi, AI e rischio geopolitico.",
     "text": "Il brief di oggi è generato automaticamente da fonti pubbliche selezionate. Il focus resta su banche centrali, mercati, tecnologia, geopolitica e grandi aziende."
@@ -35,8 +35,8 @@
     },
     {
       "name": "EUR/USD",
-      "value": "1.0552",
-      "detail": "-0.42%"
+      "value": "1.0544",
+      "detail": "-0.50%"
     },
     {
       "name": "Oro",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Bitcoin",
-      "value": "$49,456",
-      "detail": "+0.27%"
+      "value": "$47,089",
+      "detail": "-0.54%"
     },
     {
       "name": "VIX",
@@ -76,12 +76,12 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmJ3TWJHcXUtTVpqcGY0aFlLUTQyYnVOekp5WHBvTjBHNndzVm9kUnZBdDRKdUdfUGxoTGhLXy1KSTJsX0xJQk5qSUZfTTdXcW1LN2RMaGo3NzFnSlRKYThMMzBZcGtHdmhkU1dqSndwbWxuX0pXdk8tcHdaRUVWU0FfeDdocTNyYTg3Y0hmdGFyUQ?oc=5"
   },
   "geopolitics": {
-    "title": "La geopolitica resta una fonte di incertezza per i mercati",
+    "title": "IN BREVE-Astm, nuova concessione autostradale di circa 850 km in Brasile per 35 anni",
     "category": "Politica & Geopolitica",
     "source": "Reuters",
     "summary": "Questa notizia è stata selezionata automaticamente da fonti pubbliche monitorate. È utile per capire il contesto della giornata tra mercati, economia, tecnologia e geopolitica.",
     "why": "È rilevante perché può influenzare aspettative degli investitori, sentiment di mercato, costo del capitale o percezione del rischio globale.",
-    "url": "#"
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uZlZOODgzUER0Vk9fcndLS1Z0LVp5S0lqRUs0WHg5X2Y4bGJOaFlKS0hGejJnRVFzNlZHNURWMk1UNmlyOXM3c3k0bWUyWERnbHlyS2lFcEJNSTRyQUh5dXlnR2NxS050ZnQ1MnN0VQ?oc=5"
   },
   "business": {
     "title": "Magnum Shares Surge on Robust Sales",
